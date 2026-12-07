@@ -6,15 +6,15 @@
   "min_sell": -7,
   "max_sell": -3,
   "signal_weights": {
-    "Revenue": 0.65,
-    "Margin": 0.65,
-    "Debt": 0.65,
-    "ROE": 0.65,
-    "Overall": 0.65,
-    "PE": 0.65,
-    "Price": 0.71,
-    "ForwardPE": 1.0,
+    "Revenue": 0.99,
+    "Margin": 0.99,
+    "Debt": 0.99,
+    "ROE": 0.99,
+    "Overall": 0.99,
+    "PE": 1.02,
+    "Price": 1.1,
+    "ForwardPE": 1.17,
     "Macro": 1.0
   },
-  "regime": "SIDEWAYS"
+  "regime": "VOLATILE"
 }

@@ -1,30 +1,58 @@
 {
-  "updated_at": "2026-12-07T09:29:56.332916+00:00",
+  "updated_at": "2026-12-07T10:53:36.630380+00:00",
   "portfolios": {
     "LONG": {
-      "balance": 7331.433068785503,
+      "balance": 7662.371513481874,
       "initial_balance": 10000.0,
       "positions": {
-        "NVDA": {
-          "ticker": "NVDA",
-          "shares": 12.125363107541814,
-          "buy_price": 125.53,
-          "bought_at": "2026-11-23T10:11:01.224287+00:00",
-          "cost_basis": 1522.0968308897238,
-          "peak_price": 150.49
-        },
         "GOOGL": {
           "ticker": "GOOGL",
           "shares": 4.705347346000382,
           "buy_price": 274.96,
           "bought_at": "2026-11-30T10:56:26.194787+00:00",
           "cost_basis": 1293.782306256265,
-          "peak_price": 274.96
+          "peak_price": 285.39
+        },
+        "NVDA": {
+          "ticker": "NVDA",
+          "shares": 9.741252130693086,
+          "buy_price": 138.81,
+          "bought_at": "2026-12-07T10:53:36.611709+00:00",
+          "cost_basis": 1352.1832082615072,
+          "peak_price": 138.81
         }
       }
     }
   },
   "recent_trades": [
+    {
+      "timestamp": "2026-12-07T10:53:36.611734+00:00",
+      "action": "BUY",
+      "coin": "NVDA",
+      "price": 138.81,
+      "amount": 9.741252130693086,
+      "value_usd": 1352.1832082615072,
+      "balance_after": 7662.371513481874,
+      "pnl": 0.0,
+      "reasoning": "合計スコア:+6.6 → BUY | PER=14.9 割安（<15）→ バリュー投資機会 | 予想PER=8.4 < 実績14.9 → 利益成長加速の期待 | 売上成長率=103.2% 高成長（>20%） | 利益率=62.5% 高収益企業 | D/E=14 低負債 → 財務健全 | ROE=117.4% 資本効率が高い | 高値から-43.0% 下落 → 割安感あり（逆張り機会） | マクロニュースやや弱気(-2) | NVDA 総合ファンダスコア=9 優良株",
+      "confidence": 0.73,
+      "risk_level": "LOW",
+      "bot_type": "LONG"
+    },
+    {
+      "timestamp": "2026-12-07T10:53:36.600931+00:00",
+      "action": "SELL",
+      "coin": "NVDA",
+      "price": 138.81,
+      "amount": 12.125363107541814,
+      "value_usd": 1683.1216529578792,
+      "balance_after": 9014.554721743381,
+      "pnl": 161.02482206815534,
+      "reasoning": "トレーリングストップ: 高値$150.49から-7.8% (閾値-7%)",
+      "confidence": 0.9,
+      "risk_level": "LOW",
+      "bot_type": "LONG"
+    },
     {
       "timestamp": "2026-11-30T10:56:26.194796+00:00",
       "action": "BUY",
@@ -279,9 +307,9 @@
     }
   ],
   "stats": {
-    "total_buys": 11,
-    "total_sells": 7,
-    "realized_pnl": 147.31,
-    "win_rate": 42.9
+    "total_buys": 12,
+    "total_sells": 8,
+    "realized_pnl": 308.34,
+    "win_rate": 50.0
   }
 }

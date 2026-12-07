@@ -1,22 +1,22 @@
 {
-  "balance": 7331.433068785503,
+  "balance": 7662.371513481874,
   "initial_balance": 10000.0,
   "positions": {
-    "NVDA": {
-      "ticker": "NVDA",
-      "shares": 12.125363107541814,
-      "buy_price": 125.53,
-      "bought_at": "2026-11-23T10:11:01.224287+00:00",
-      "cost_basis": 1522.0968308897238,
-      "peak_price": 150.49
-    },
     "GOOGL": {
       "ticker": "GOOGL",
       "shares": 4.705347346000382,
       "buy_price": 274.96,
       "bought_at": "2026-11-30T10:56:26.194787+00:00",
       "cost_basis": 1293.782306256265,
-      "peak_price": 274.96
+      "peak_price": 285.39
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "shares": 9.741252130693086,
+      "buy_price": 138.81,
+      "bought_at": "2026-12-07T10:53:36.611709+00:00",
+      "cost_basis": 1352.1832082615072,
+      "peak_price": 138.81
     }
   }
 }
