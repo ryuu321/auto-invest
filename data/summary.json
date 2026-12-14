@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T15:03:07.331509+00:00",
+  "updated_at": "2026-12-14T16:45:13.287831+00:00",
   "portfolios": {
     "LONG": {
-      "balance": 7662.371513481874,
+      "balance": 7563.838748179914,
       "initial_balance": 10000.0,
       "positions": {
         "GOOGL": {
@@ -15,16 +15,44 @@
         },
         "NVDA": {
           "ticker": "NVDA",
-          "shares": 9.741252130693086,
-          "buy_price": 138.81,
-          "bought_at": "2026-12-07T10:53:36.611709+00:00",
-          "cost_basis": 1352.1832082615072,
-          "peak_price": 138.81
+          "shares": 10.517650880216058,
+          "buy_price": 126.91,
+          "bought_at": "2026-12-14T16:45:13.278701+00:00",
+          "cost_basis": 1334.79507320822,
+          "peak_price": 126.91
         }
       }
     }
   },
   "recent_trades": [
+    {
+      "timestamp": "2026-12-14T16:45:13.278715+00:00",
+      "action": "BUY",
+      "coin": "NVDA",
+      "price": 126.91,
+      "amount": 10.517650880216058,
+      "value_usd": 1334.79507320822,
+      "balance_after": 7563.838748179914,
+      "pnl": 0.0,
+      "reasoning": "合計スコア:+10.2 → BUY | PER=13.6 割安（<15）→ バリュー投資機会 | 予想PER=7.6 < 実績13.6 → 利益成長加速の期待 | 売上成長率=103.2% 高成長（>20%） | 利益率=62.5% 高収益企業 | D/E=15 低負債 → 財務健全 | ROE=117.4% 資本効率が高い | 高値から-47.9% 下落 → 割安感あり（逆張り機会） | マクロニュースやや弱気(-2) | NVDA 総合ファンダスコア=9 優良株",
+      "confidence": 1.0,
+      "risk_level": "LOW",
+      "bot_type": "LONG"
+    },
+    {
+      "timestamp": "2026-12-14T16:45:13.276955+00:00",
+      "action": "SELL",
+      "coin": "NVDA",
+      "price": 126.91,
+      "amount": 9.741252130693086,
+      "value_usd": 1236.2623079062596,
+      "balance_after": 8898.633821388134,
+      "pnl": -115.92090035524757,
+      "reasoning": "トレーリングストップ: 高値$138.81から-8.6% (閾値-7%)",
+      "confidence": 0.9,
+      "risk_level": "LOW",
+      "bot_type": "LONG"
+    },
     {
       "timestamp": "2026-12-07T10:53:36.611734+00:00",
       "action": "BUY",
@@ -307,9 +335,9 @@
     }
   ],
   "stats": {
-    "total_buys": 12,
-    "total_sells": 8,
-    "realized_pnl": 308.34,
-    "win_rate": 50.0
+    "total_buys": 13,
+    "total_sells": 9,
+    "realized_pnl": 192.42,
+    "win_rate": 44.4
   }
 }
